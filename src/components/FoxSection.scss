@@ -1,0 +1,96 @@
+.fox-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 8%;
+  background: linear-gradient(180deg, #f8f9ff 0%, #eef1ff 100%);
+  overflow: hidden;
+
+  @media (max-width: 992px) {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 5%;
+  }
+}
+
+/* 🔸 відео */
+.fox-section__video {
+  flex: 1;
+  position: relative;
+  max-width: 480px;
+
+  .fox-video {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    display: block;
+    filter: drop-shadow(0 0 16px rgba(120, 125, 255, 0.4))
+            drop-shadow(0 0 30px rgba(120, 125, 255, 0.2));
+  }
+}
+
+/* 🔹 текстова частина */
+.fox-section__text {
+  flex: 1.2;
+  color: #1c1c3d;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+
+  h2 {
+    font-size: 2rem;
+    line-height: 1.3;
+    color: #181834;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 1.1rem;
+    max-width: 500px;
+    opacity: 0.9;
+    line-height: 1.6;
+  }
+
+  .fox-btn {
+    background: #6068ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 26px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    align-self: flex-start;
+
+    &:hover {
+      background: #4b52e3;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 992px) {
+      align-self: center;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .fox-section {
+    padding: 40px 5%;
+  }
+
+  .fox-section__video {
+    max-width: 100%;
+  }
+
+  .fox-section__text {
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    p {
+      font-size: 1rem;
+    }
+  }
+}
