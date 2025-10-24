@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/logistik/static/css/main.ad773d55.css",
+    "main.js": "/logistik/static/js/main.68e257b9.js",
+    "static/js/453.0d3348f0.chunk.js": "/logistik/static/js/453.0d3348f0.chunk.js",
+    "static/media/fox1.png": "/logistik/static/media/fox1.0a16b86c36b097cf4b4c.png",
+    "static/media/train.jpeg": "/logistik/static/media/train.404f9e03a1bbbf62861d.jpeg",
+    "static/media/fox.png": "/logistik/static/media/fox.8aba033b79e629bda6a4.png",
+    "static/media/sea.jpeg": "/logistik/static/media/sea.bdd6b35b878767658b67.jpeg",
+    "static/media/oversize.jpeg": "/logistik/static/media/oversize.2fa95229e425c80604f4.jpeg",
+    "static/media/fox.mp4": "/logistik/static/media/fox.c98735b40bd4265c314b.mp4",
+    "static/media/cargo.jpeg": "/logistik/static/media/cargo.27b75dfb405f994a9980.jpeg",
+    "static/media/auto.jpeg": "/logistik/static/media/auto.61117cdfe2d4d2b5a850.jpeg",
+    "static/media/avia.jpeg": "/logistik/static/media/avia.1ce35e0903328ee268db.jpeg",
+    "static/media/temperature.jpeg": "/logistik/static/media/temperature.7147a3f49e26f07d90f1.jpeg",
+    "static/media/danger.jpeg": "/logistik/static/media/danger.a9efe296972a8f263f4f.jpeg",
+    "static/media/customs.jpeg": "/logistik/static/media/customs.f4dbdfb89fdd2952bbbe.jpeg",
+    "index.html": "/logistik/index.html",
+    "main.ad773d55.css.map": "/logistik/static/css/main.ad773d55.css.map",
+    "main.68e257b9.js.map": "/logistik/static/js/main.68e257b9.js.map",
+    "453.0d3348f0.chunk.js.map": "/logistik/static/js/453.0d3348f0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ad773d55.css",
+    "static/js/main.68e257b9.js"
+  ]
+}
